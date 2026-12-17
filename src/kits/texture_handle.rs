@@ -74,7 +74,7 @@ impl TextureHandleNoMut {
 
     /// width x height
     pub fn size(&self) -> [usize; 2] {
-        self.tex_mngr.read().meta(self.id).map_or([0, 0], |tex| tex.size)
+        self.tex_mngr.read().meta(self.id).map_or([0, 0], |tex| tex.resolution)
     }
 
     /// width x height
